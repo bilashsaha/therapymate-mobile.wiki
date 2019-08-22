@@ -24,3 +24,8 @@ cd /usr/local/bin && sudo tar --strip-components 1 -xzf ~/node-v0.12.7-linux-x64
 ```
 
 Java: 1.8.0 (open jdk)
+
+
+
+### In case cordova/node related error, follow this:
+
