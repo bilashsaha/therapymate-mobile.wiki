@@ -36,3 +36,12 @@ Java: 1.8.0 (open jdk)
 1. `ionic platform remove android`
 2. `ionic platform add android`
 3. `ionic build android`
+
+### Build release
+1. `cordova build --release android`
+2. `cp /home/USER/projects/mobile/therapymate/platforms/android/build/outputs/apk/android-release-unsigned.apk /home/USER/projects/mobile/therapymate`
+3. `jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore android-release-key.keystore android-release-unsigned.apk tm`
+4. `/home/USER/Android/Sdk/build-tools/.0.2/zipalign -v 4 android-release-unsigned.apk therapymate.apk`
+
+
+
