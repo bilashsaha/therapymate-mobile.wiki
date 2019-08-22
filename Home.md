@@ -23,6 +23,8 @@ wget https://nodejs.org/dist/v0.12.7/node-v0.12.7-linux-x64.tar.gz
 cd /usr/local/bin && sudo tar --strip-components 1 -xzf ~/node-v0.12.7-linux-x64.tar.gz
 ```
 
+OR use `nvm` to install node `0.12.7` with other nodes
+
 Java: 1.8.0 (open jdk)
 
 
