@@ -43,5 +43,8 @@ Java: 1.8.0 (open jdk)
 3. `jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore android-release-key.keystore android-release-unsigned.apk tm`
 4. `/home/USER/Android/Sdk/build-tools/.0.2/zipalign -v 4 android-release-unsigned.apk therapymate.apk`
 
+### Related links for error
+1. https://github.com/sass/node-sass/issues/2100
+
 
 
