@@ -1,0 +1,26 @@
+## Environment
+
+`ionic info`
+```
+Your system information:
+
+Cordova CLI: 6.5.0
+Ionic CLI Version: 1.4.0
+Ionic App Lib Version: 0.0.16
+OS: Distributor ID:	Ubuntu Description:	Ubuntu 16.04.4 LTS 
+OS: Distributor ID:	Ubuntu Description:	Ubuntu 18.04.2 LTS 
+Node Version: v0.12.7
+```
+
+`npm -v`
+```
+2.11.3
+```
+
+How to setup old nodejs:
+```
+wget https://nodejs.org/dist/v0.12.7/node-v0.12.7-linux-x64.tar.gz
+cd /usr/local/bin && sudo tar --strip-components 1 -xzf ~/node-v0.12.7-linux-x64.tar.gz
+```
+
+Java: 1.8.0 (open jdk)
