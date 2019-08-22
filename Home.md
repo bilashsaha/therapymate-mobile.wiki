@@ -31,3 +31,8 @@ Java: 1.8.0 (open jdk)
 1. Place Sdk folder into `/home/USER/Android`
 2. `export ANDROID_HOME=/home/USER/Android/Sdk` 
 3. Place cordova folder into `/home/USER/.nvm/versions/node/v0.12.7/lib/node_modules`
+
+### Build APK
+1. `ionic platform remove android`
+2. `ionic platform add android`
+3. `ionic build android`
