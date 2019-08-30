@@ -27,9 +27,7 @@ OR use `nvm` to install node `0.12.7` with other nodes
 
 Java: 1.8.0 (open jdk)
 
-
-
-### In case cordova/node/build related error, follow this:
+### In case cordova/node/build related error, Download Sdk and cordova zip files from here and follow the steps bellow:
 1. Place Sdk folder into `/home/USER/Android`
 2. `export ANDROID_HOME=/home/USER/Android/Sdk` 
 3. Place cordova folder into `/home/USER/.nvm/versions/node/v0.12.7/lib/node_modules`
