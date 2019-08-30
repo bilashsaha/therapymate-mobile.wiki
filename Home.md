@@ -32,7 +32,7 @@ https://www.dropbox.com/s/lecle9om6bm8upw/Andoid%20SDk.zip?dl=0
 https://www.dropbox.com/s/jirai06xzv50q39/cordova.zip?dl=0
 
 1. Place Sdk folder into `/home/$USER/Android`
-2. `export ANDROID_HOME=/home/$USER/Android/Sdk` 
+2. `echo "export ANDROID_HOME=/home/$USER/Android/Sdk" >> ~/.bash_profile`
 3. Place cordova folder into `/home/$USER/.nvm/versions/node/v0.12.7/lib/node_modules`
 
 ### Build APK
