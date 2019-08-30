@@ -31,9 +31,9 @@ Java: 1.8.0 (open jdk)
 https://www.dropbox.com/s/lecle9om6bm8upw/Andoid%20SDk.zip?dl=0
 https://www.dropbox.com/s/jirai06xzv50q39/cordova.zip?dl=0
 
-1. Place Sdk folder into `/home/USER/Android`
-2. `export ANDROID_HOME=/home/USER/Android/Sdk` 
-3. Place cordova folder into `/home/USER/.nvm/versions/node/v0.12.7/lib/node_modules`
+1. Place Sdk folder into `/home/$USER/Android`
+2. `export ANDROID_HOME=/home/$USER/Android/Sdk` 
+3. Place cordova folder into `/home/$USER/.nvm/versions/node/v0.12.7/lib/node_modules`
 
 ### Build APK
 1. `ionic platform remove android`
@@ -42,9 +42,9 @@ https://www.dropbox.com/s/jirai06xzv50q39/cordova.zip?dl=0
 
 ### Build release
 1. `cordova build --release android`
-2. `cp /home/USER/projects/mobile/therapymate/platforms/android/build/outputs/apk/android-release-unsigned.apk /home/USER/projects/mobile/therapymate`
+2. `cp /home/$USER/projects/mobile/therapymate/platforms/android/build/outputs/apk/android-release-unsigned.apk /home/$USER/projects/mobile/therapymate`
 3. `jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore android-release-key.keystore android-release-unsigned.apk tm`
-4. `/home/USER/Android/Sdk/build-tools/.0.2/zipalign -v 4 android-release-unsigned.apk therapymate.apk`
+4. `/home/$USER/Android/Sdk/build-tools/.0.2/zipalign -v 4 android-release-unsigned.apk therapymate.apk`
 
 ### Related links for error
 1. https://github.com/sass/node-sass/issues/2100
