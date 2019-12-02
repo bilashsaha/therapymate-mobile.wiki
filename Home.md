@@ -50,5 +50,8 @@ https://www.dropbox.com/s/jirai06xzv50q39/cordova.zip?dl=0
 ### Related links for error
 1. https://github.com/sass/node-sass/issues/2100
 
+### Icon 1024x1024 issue
+1. After building ios platform, revert AppIcon.appiconset directory to preserve the old generated icons which will not generate properly for old version issue.
+
 
 
